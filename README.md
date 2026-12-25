@@ -21,10 +21,6 @@
 - Xác thực người dùng (Authentication).
 - Kết nối và thao tác với cơ sở dữ liệu.
 
-## Vai trò thực hiện
-
-Đây là dự án cá nhân, được thực hiện trong quá trình học môn Lập trình Web. Tôi phụ trách phát triển các chức năng của website và áp dụng kiến thức ASP.NET Core MVC, SQL Server vào xây dựng ứng dụng.
-
 ## Mã nguồn
 
 [Truy cập repository trên GitHub](https://github.com/NguyenTrung180424/LapTrinhWeb)
